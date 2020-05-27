@@ -43,6 +43,8 @@ https://www.creatis.insa-lyon.fr/vip/
 - Very old ([2013](http://dx.doi.org/10.1109/TMI.2012.2220154)) yet surprisingly still [in use](https://www.creatis.insa-lyon.fr/vip/news.html)
 - No workflows
 - No visualization
+- Public instance is free to use
+- Provides FreeSurfer v5.3.0 (recon-all)
 
 ### Airavata
 
