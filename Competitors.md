@@ -4,7 +4,7 @@ Comparison of similar projects: web platforms for distributed scientific computi
 
 Project | Sponsor | Focus | Backend | > Size | Description
 --------|---------|-------|-------|------|------------
-[ChRIS](#chris)    | Boston Children's Hospital, RedHat | Neuroimaging | Python, Docker |idk|That's us!
+[ChRIS](#chris)    | Boston Children's Hospital, RedHat | Neuroimaging | Python, Docker |150 users|That's us!
 [Galaxy](#galaxy) | Penn State, Johns Hopkins, OHSU, Cleveland Clinic | Genomics | Python, XML | 120 public instances, 9,500 citations | "web-based platform for data intensive biomedical research" ... "makes advanced computational tools usable by non experts." [(Afgan et. al, 2016)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987906/) [slides](https://training.galaxyproject.org/training-material/topics/introduction/slides/introduction.html)
 [CBrain](#cbrain) | McGill (Canada) | Neuroimaging | Ruby, Boutiques (Docker) | 500 users | Accessing and processing of large data on high-performance computing infrastructures. [poster](http://mcin.ca/wp-content/uploads/2017/08/CBRAIN_Poster_Doyle_HBM_2017.pdf) [demo](https://github.com/aces/cbrain/wiki/User-Guides)
 [VIP](#vip) | INSA Lyon (France) | Neuroimaging | Boutiques (Docker) | 750 users |  Web portal for medical simulation and image data analysis on the European Grid Infrastructure. [poster](https://project.inria.fr/fli/files/2015/03/VIP-poster.pdf)
