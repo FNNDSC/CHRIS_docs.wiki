@@ -66,7 +66,11 @@ Is not open source.
 
 ### Terra
 
+https://terra.bio
 
+Based on [cromwell](https://cromwell.readthedocs.io/en/stable/) and Google Cloud Platform. Share Jupyter notebooks and customize VMS to run them.
+
+[Intro playlist on YouTube](https://www.youtube.com/playlist?list=PLh_zJaZ9uQ7P0w6bMLWgL8oDul2EiNlv6)
 
 ## Other
 
