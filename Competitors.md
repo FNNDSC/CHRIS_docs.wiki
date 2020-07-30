@@ -8,6 +8,8 @@ Old page (outdated info): https://github.com/FNNDSC/CHRIS_docs/wiki/Competitors/
 
 ## Notes
 
+Empty cells mean "idk/haven't looked into it yet/can't find out." If a platform does not have that feature, then the cell will have the value "none."
+
 ### Focus
 
 Platform is tailored to a field of science, but usually it can be used to run any kind of software.
