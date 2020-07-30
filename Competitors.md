@@ -1,3 +1,7 @@
+# This page is being moved to [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
+
+https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b
+
 Comparison of similar projects: web platforms for distributed scientific computing.
 
 ## Most Similar
