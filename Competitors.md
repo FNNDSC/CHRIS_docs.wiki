@@ -1,88 +1,47 @@
-# This page is being moved to [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
+# This page was moved to [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
 
-https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b
+Selected (open source, web UI): [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
 
-Comparison of similar projects: web platforms for distributed scientific computing.
+All projects (including proprietary, unmaintained, and technical): [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=0a5a8a0a0ebc443b9e600111d9e72b1b)
 
-## Most Similar
+Old page (outdated info): https://github.com/FNNDSC/CHRIS_docs/wiki/Competitors/2542293b1f1a2436af9aa8f09aa62a5bcdf738ce
 
-Project | Sponsor | Focus | Backend | > Size | Description
---------|---------|-------|-------|------|------------
-[ChRIS](#chris)    | Boston Children's Hospital, RedHat | Neuroimaging | Python, Docker |150 users|That's us!
-[Galaxy](#galaxy) | Penn State, Johns Hopkins, OHSU, Cleveland Clinic | Genomics | Python, XML | 120 public instances, 9,500 citations | "web-based platform for data intensive biomedical research" ... "makes advanced computational tools usable by non experts." [(Afgan et. al, 2016)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987906/) [slides](https://training.galaxyproject.org/training-material/topics/introduction/slides/introduction.html)
-[CBrain](#cbrain) | McGill (Canada) | Neuroimaging | Ruby, Boutiques (Docker) | 500 users | Accessing and processing of large data on high-performance computing infrastructures. [poster](http://mcin.ca/wp-content/uploads/2017/08/CBRAIN_Poster_Doyle_HBM_2017.pdf) [demo](https://github.com/aces/cbrain/wiki/User-Guides)
-[brainlife.io](#brainlife) | | | | |
-[VIP](#vip) | INSA Lyon (France) | Neuroimaging | Boutiques (Docker) | 750 users |  Web portal for medical simulation and image data analysis on the European Grid Infrastructure. [poster](https://project.inria.fr/fli/files/2015/03/VIP-poster.pdf)
-[Airavata](#airavata) | Apache | General | Java, ??? | ??? | Compose, manage, execute, and monitor large scale applications and workflows on distributed computing resources such as local clusters, supercomputers,computational grids, and computing clouds. [demo](https://cwiki.apache.org/confluence/display/AIRAVATA/PEARC17+Building+Science+Gateways+using+Apache+Airavata+Tutorial+Agenda?preview=/70257478/71764631/Airavata-PGA-Hands-On.pptx)
-[Flywheel](#flywheel) | Commercial | Medical | Matlab, Python, R | 14 universities | Not open source
-[Terra](#terra) | Broad Institute | Genetics | Jupyter Notebook | | Requires Google Cloud, not open source
+## Notes
 
-### ChRIS
+### Focus
 
-http://chrisproject.org/
+Platform is tailored to a field of science, but usually it can be used to run any kind of software.
 
-- prettiest UI
-- Openshift
-- Swift storage
-- Schema blind, no enforcement of file types
+### Compute
 
-### Galaxy
+How the application was deployed.
 
-https://usegalaxy.org/
+Once again, technically anything can be deployed anywhere, but only _conventional_ deployment environments are listed.
 
-- Most popular
-- Does not use Docker
-- File types can be denoted
+### Tool
 
-### CBrain
+How runnable jobs are described.
 
-http://mcin.ca/technology/cbrain/
+### Pipelining
 
-- No workflows (chain tools using directed acyclic graph)
-- No visualization
-- Upload/download using SFTP
+How chains (a directed acyclic graph) of runnable jobs are defined.
 
-# Brainlife.io
+### Visualization
 
-https://brainlife.io/
+Options to view the output.
 
-### VIP
+### Users
 
-https://www.creatis.insa-lyon.fr/vip/
+Estimated number of current users (lower bound).
 
-- Very old ([2013](http://dx.doi.org/10.1109/TMI.2012.2220154)) yet surprisingly still [in use](https://www.creatis.insa-lyon.fr/vip/news.html)
-- No workflows
-- No visualization
-- Public instance is free to use
-- Provides FreeSurfer v5.3.0 (recon-all)
+### Description
 
-### Airavata
+Useful blurb, quoted from the vendor.
 
-https://airavata.apache.org/
+### Demo
 
-Notes incomplete.
+Live instance, may or may not be able to create an account to do a test run.
 
-### Flywheel
+### Preview
 
-https://flywheel.io
-
-Is not open source.
-
-### Terra
-
-https://terra.bio
-
-Based on [cromwell](https://cromwell.readthedocs.io/en/stable/) and Google Cloud Platform. Share Jupyter notebooks and customize VMS to run them.
-
-[Intro playlist on YouTube](https://www.youtube.com/playlist?list=PLh_zJaZ9uQ7P0w6bMLWgL8oDul2EiNlv6)
-
-## Other
-
-Apache Taverna, [no longer maintained](https://github.com/apache/incubator-taverna-engine/blob/master/README.md#taverna-project-retired).
-
-### Not Relevant
-
-These are meant for developers, not users. Workflows are coded up in a programming language (opposed to created in a web browser).
-
-- [Flyte](https://eng.lyft.com/introducing-flyte-cloud-native-machine-learning-and-data-processing-platform-fb2bb3046a59)
-
+Video, screenshots, posters, or presentations of the application in action.
