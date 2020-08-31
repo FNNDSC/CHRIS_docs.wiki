@@ -34,7 +34,7 @@ Options to view the output.
 
 ### Users
 
-Estimated number of current users (lower bound).
+Practically a random guess at the lower bound of how many users, unless a source is given.
 
 ### Description
 
