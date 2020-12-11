@@ -25,6 +25,7 @@ docker build -t local/chris:dev -f Dockerfile_dev .
 ```
 
 3. Run CUBE
+
 In ``docker-compose_dev.yml`` change ``CHRISREPO`` and ``PFCONREPO`` to ``local``
 
 ```bash
