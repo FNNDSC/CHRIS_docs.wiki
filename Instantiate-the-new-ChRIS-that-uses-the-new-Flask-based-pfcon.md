@@ -26,5 +26,6 @@ docker build -t local/chris:dev -f Dockerfile_dev .
 In ``docker-compose_dev.yml`` change ``CHRISREPO`` and ``PFCONREPO`` to ``local``
 
 ```bash
+cd ChRIS_ultron_backEnd
 ./make.sh
 ```
