@@ -52,7 +52,7 @@ export STOREBASE=$(pwd)/FS/remote
 docker-compose -f docker-compose_dev.yml run --service-ports pfcon_service
 ```
 
-4. Add the new pfcon-pfioh-pman instances as a remopte environment
+4. Add the new ``pfcon-pfioh-pman`` instances as a remote environment
 
     * Log in to CUBE's admin site http://localhost:8000/chris-admin/
     * Add a new compute resource with ``Compute url:`` ``http://<your_machine_ip_addr>:5006``
