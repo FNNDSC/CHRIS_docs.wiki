@@ -55,7 +55,13 @@ docker-compose -f docker-compose_dev.yml run --service-ports pfcon_service
 
 4. Add the new ``pfcon-pfioh-pman`` instances as a remote environment
 
-    * Log in to CUBE's admin site http://localhost:8000/chris-admin/
-    * Add a new compute resource with ``Compute url:`` ``http://<your_machine_ip_addr>:5006``
-    * Register your testing plugins with the new compute resource
+```bash
+chris_dev=$(docker ps -f ancestor=local/chris:dev -f name=chris_dev -q)
+docker exec $chris_dev python plugins/services/manager.py add ipfcon <your_machine_ip_addr>:5006  --description "Interactive pfcon"
+```
 
+5. Register your testing plugins with the new ``ipfcon`` compute resource
+```bash
+./utils/scripts/upload_plugin.sh chris pl-fshack fnndsc/pl-fshack https://github.com/FNNDSC/pl-fshack
+docker exec $chris_dev python plugins/services/manager.py register ipfcon --pluginname pl-fshack
+```
