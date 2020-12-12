@@ -61,7 +61,13 @@ docker exec $chris_dev python plugins/services/manager.py add ipfcon <your_machi
 ```
 
 5. Register your testing plugins with the new ``ipfcon`` compute resource
+
+Upload your test plugin to the ChRIS store (e.g. ``pl-fshack``):
 ```bash
 ./utils/scripts/upload_plugin.sh chris pl-fshack fnndsc/pl-fshack https://github.com/FNNDSC/pl-fshack
+```
+
+Register your test plugin with the ``ipfcon`` compute resource
+```bash
 docker exec $chris_dev python plugins/services/manager.py register ipfcon --pluginname pl-fshack
 ```
