@@ -57,7 +57,7 @@ docker-compose -f docker-compose_dev.yml run --service-ports pfcon_service
 
 ```bash
 chris_dev=$(docker ps -f ancestor=local/chris:dev -f name=chris_dev -q)
-docker exec $chris_dev python plugins/services/manager.py add ipfcon <your_machine_ip_addr>:5006  --description "Interactive pfcon"
+docker exec $chris_dev python plugins/services/manager.py add ipfcon http://<your_machine_ip_addr>:5006  --description "Interactive pfcon"
 ```
 
 5. Register your testing plugins with the new ``ipfcon`` compute resource
