@@ -29,4 +29,4 @@ Example:
 
 ## Dockerfile_dev
 
-The file `Dockerfile_dev` is still built on Dockerhub. Its base image is `fnndsc/ubuntu-python3` (which I would like to call legacy) and it contains extra packages which might be helpful for debugging.
+The file `Dockerfile_dev` is still built on Dockerhub autobuilds with the tag `:dev`. Its base image is `fnndsc/ubuntu-python3` (which I would like to call legacy) and it contains extra packages which might be helpful for debugging.
