@@ -14,4 +14,15 @@ Unit tests (`nosetests`) and [integration tests](https://github.com/FNNDSC/cube-
 
 Reference implementation: https://github.com/FNNDSC/pfioh/blob/master/.github/workflows/ci.yml
 
+## Version Tags
+
 The docker image is tagged `:latest` when the workflow is triggered by a push, or `:<tagname>` when triggered by a git tag. Tag and push for the same commit trigger two separate workflow events. In effect, when a new version is committed, tagged, and pushed, the same image is built twice and it will have the docker tags `:latest` and `:<tagname>`.
+
+Example:
+
+- [triggered by push](https://github.com/FNNDSC/pfioh/actions/runs/522314285)
+- [triggered by tag](https://github.com/FNNDSC/pfioh/actions/runs/522314441)
+
+## Secrets
+
+`DOCKER_USERNAME`, `DOCKER_PASSWORD`, and `SLACK_WEBHOOK` should be stored in organization-wide secrets.
