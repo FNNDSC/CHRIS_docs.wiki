@@ -26,3 +26,7 @@ Example:
 ## Secrets
 
 `DOCKER_USERNAME`, `DOCKER_PASSWORD`, and `SLACK_WEBHOOK` should be stored in organization-wide secrets.
+
+## Dockerfile_dev
+
+The file `Dockerfile_dev` is still built on Dockerhub. Its base image is `fnndsc/ubuntu-python3` (which I would like to call legacy) and it contains extra packages which might be helpful for debugging.
