@@ -33,7 +33,7 @@ git checkout pfcon_flask
 docker build -t local/chris:dev -f Dockerfile_dev .
 ```
 
-3. Run CUBE
+4. Run CUBE
 
 In ``docker-compose_dev.yml`` change ``CHRISREPO``, ``PFCONREPO`` and ``PMANREPO`` to ``local``
 
