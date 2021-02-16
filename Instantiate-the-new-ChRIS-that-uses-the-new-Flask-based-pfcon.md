@@ -51,7 +51,7 @@ cd pfcon
 git checkout flask
 docker build -t local/pfcon:dev -f Dockerfile_dev .
 ```
-2. Modify ``pfcon/docker-compose_dev.yml`` to use ``local/pfcon:dev``
+2. Modify ``pfcon/docker-compose_dev.yml`` to use ``local/pfcon:dev`` and ``local/pman``
 
 3. Run interactive pfcon
 
