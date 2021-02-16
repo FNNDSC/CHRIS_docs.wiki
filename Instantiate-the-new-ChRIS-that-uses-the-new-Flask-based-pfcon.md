@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This page provides instructions to instantiate and test the new ChRIS that uses the new Flask-based pfcon
+This page provides instructions to instantiate and test the new ChRIS that uses the new Flask-based pfcon and pman microservices
 
 ### Instantiate the new ChRIS
 
