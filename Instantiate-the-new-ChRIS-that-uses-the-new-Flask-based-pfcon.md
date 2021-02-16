@@ -6,7 +6,16 @@ This page provides instructions to instantiate and test the new ChRIS that uses 
 
 ### Instantiate the new ChRIS
 
-1. Build local pfcon
+1. Build local pman
+
+```bash
+git clone https://github.com/FNNDSC/pman.git
+cd pman
+git checkout flask
+docker build -t local/pman .
+```
+
+2. Build local pfcon
 
 ```bash
 git clone https://github.com/FNNDSC/pfcon.git
@@ -15,7 +24,7 @@ git checkout flask
 docker build -t local/pfcon .
 ```
 
-2. Build local CUBE
+3. Build local CUBE
 
 ```bash
 git clone https://github.com/FNNDSC/ChRIS_ultron_backEnd.git
@@ -26,7 +35,7 @@ docker build -t local/chris:dev -f Dockerfile_dev .
 
 3. Run CUBE
 
-In ``docker-compose_dev.yml`` change ``CHRISREPO`` and ``PFCONREPO`` to ``local``
+In ``docker-compose_dev.yml`` change ``CHRISREPO``, ``PFCONREPO`` and ``PMANREPO`` to ``local``
 
 ```bash
 cd ChRIS_ultron_backEnd
