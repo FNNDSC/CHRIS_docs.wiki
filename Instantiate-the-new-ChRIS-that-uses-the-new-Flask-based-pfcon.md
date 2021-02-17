@@ -42,7 +42,7 @@ cd ChRIS_ultron_backEnd
 ./make.sh
 ```
 
-### Add an additional remote environment with an interactive pfcon on another terminal for deeper testing
+### Optionally add an additional remote environment with an interactive pfcon on another terminal for deeper testing
 
 1. Build local dev pfcon
 
