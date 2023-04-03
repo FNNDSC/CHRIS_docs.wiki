@@ -1,8 +1,8 @@
-# This page was moved to [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
+# This page was moved to [notion.so](https://eminent-shirt-8f9.notion.site/3f3e69007196418c8d8e11753bd7e929?v=0a5a8a0a0ebc443b9e600111d9e72b1b)
 
-Selected (open source, web UI): [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=68a11620902a4461922f459e819d1d3b)
+Selected (open source, web UI): [notion.so](https://eminent-shirt-8f9.notion.site/3f3e69007196418c8d8e11753bd7e929?v=0a5a8a0a0ebc443b9e600111d9e72b1b)
 
-All projects (including proprietary, unmaintained, and technical): [notion.so](https://www.notion.so/3f3e69007196418c8d8e11753bd7e929?v=0a5a8a0a0ebc443b9e600111d9e72b1b)
+All projects (including proprietary, unmaintained, and technical): [notion.so](https://eminent-shirt-8f9.notion.site/3f3e69007196418c8d8e11753bd7e929?v=0a5a8a0a0ebc443b9e600111d9e72b1b)
 
 Old page (outdated info): https://github.com/FNNDSC/CHRIS_docs/wiki/Competitors/2542293b1f1a2436af9aa8f09aa62a5bcdf738ce
 
