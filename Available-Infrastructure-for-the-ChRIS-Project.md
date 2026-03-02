@@ -1,3 +1,6 @@
+> [!WARNING]
+> This document is historical.
+
 ## Introduction
 
 We need to provide two deployments of CUBE:
